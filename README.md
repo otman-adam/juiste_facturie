@@ -1,2 +1,1 @@
 # FOSSBilling
-Integration Project - Facturatie
