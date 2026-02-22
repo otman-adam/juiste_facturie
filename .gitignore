@@ -2,3 +2,19 @@ vendor/
 config.php
 db
 .env
+
+# Cache and logs - environment-specific, generated at runtime
+src/data/cache/
+src/data/log/
+src/data/uploads/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
