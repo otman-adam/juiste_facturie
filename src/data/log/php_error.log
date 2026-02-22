@@ -1,2 +1,23 @@
 [22-Feb-2026 15:06:54 UTC] Call to undefined method DebugBar\DataCollector\RequestDataCollector::useHtmlVarDumper() at /var/www/html/index.php : 17
 [22-Feb-2026 15:17:10 UTC] Call to undefined method DebugBar\DataCollector\RequestDataCollector::useHtmlVarDumper() at /var/www/html/index.php : 17
+[22-Feb-2026 15:38:15 UTC] Call to undefined method DebugBar\DataCollector\RequestDataCollector::useHtmlVarDumper() at /var/www/html/index.php : 17
+[22-Feb-2026 15:39:44 UTC] Call to undefined method DebugBar\DataCollector\RequestDataCollector::useHtmlVarDumper() at /var/www/html/index.php : 17
+[22-Feb-2026 22:06:51 UTC] Call to undefined method DebugBar\DataCollector\RequestDataCollector::useHtmlVarDumper() at /var/www/html/index.php : 17
+[22-Feb-2026 22:07:10 UTC] Call to undefined method DebugBar\DataCollector\RequestDataCollector::useHtmlVarDumper() at /var/www/html/index.php : 17
+[22-Feb-2026 22:09:52 UTC] Call to undefined method DebugBar\DataCollector\RequestDataCollector::useHtmlVarDumper() at /var/www/html/index.php : 17
+[22-Feb-2026 22:10:29 UTC] Call to undefined method DebugBar\DataCollector\RequestDataCollector::useHtmlVarDumper() at /var/www/html/index.php : 17
+[22-Feb-2026 22:15:00 UTC] PDOException was thrown when trying to read the session data: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'fossbilling.session' doesn't exist. at /var/www/html/library/PdoSessionHandler.php : 140
+[22-Feb-2026 22:17:41 UTC] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'fingerprint' in 'SET' at /var/www/html/vendor/gabordemooij/redbean/RedBeanPHP/Driver/RPDO.php : 206
+[22-Feb-2026 22:17:45 UTC] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'fingerprint' in 'SET' at /var/www/html/vendor/gabordemooij/redbean/RedBeanPHP/Driver/RPDO.php : 206
+[22-Feb-2026 22:18:25 UTC] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'fossbilling.extension' doesn't exist at /var/www/html/vendor/gabordemooij/redbean/RedBeanPHP/Driver/RPDO.php : 206
+[22-Feb-2026 22:18:26 UTC] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'fossbilling.extension' doesn't exist at /var/www/html/vendor/gabordemooij/redbean/RedBeanPHP/Driver/RPDO.php : 206
+[22-Feb-2026 22:20:26 UTC] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'fossbilling.extension' doesn't exist at /var/www/html/vendor/gabordemooij/redbean/RedBeanPHP/Driver/RPDO.php : 206
+[22-Feb-2026 22:33:06 UTC] Session ID afe7fcb05e5b03863af3849603159c59 has potentially been hijacked as it failed the fingerprint check. The session has automatically been destroyed.
+[22-Feb-2026 22:33:18 UTC] Session ID 6dd57fe5ca941c6e62f3161d96474215 has potentially been hijacked as it failed the fingerprint check. The session has automatically been destroyed.
+[22-Feb-2026 22:33:26 UTC] Session ID 64f5378911e8d9b5ac3f7ddc58284eb7 has potentially been hijacked as it failed the fingerprint check. The session has automatically been destroyed.
+[22-Feb-2026 22:33:40 UTC] Session ID e2206c8364fb0fb0c1113a03fa4aeba1 has potentially been hijacked as it failed the fingerprint check. The session has automatically been destroyed.
+[22-Feb-2026 22:33:47 UTC] Session ID 4835baeaaf3641ad0013e1382ec204bc has potentially been hijacked as it failed the fingerprint check. The session has automatically been destroyed.
+[22-Feb-2026 22:36:46 UTC] Session ID c6c655b1fd9bc918b0ccefea162a2d07 has potentially been hijacked as it failed the fingerprint check. The session has automatically been destroyed.
+[22-Feb-2026 22:36:51 UTC] Session ID 3c7a779b35bb7c0add2b2b9c9ccf4fa7 has potentially been hijacked as it failed the fingerprint check. The session has automatically been destroyed.
+[22-Feb-2026 22:37:09 UTC] Session ID 12a381ed4396ce9454d0fd8cf84f077e has potentially been hijacked as it failed the fingerprint check. The session has automatically been destroyed.
+[22-Feb-2026 22:37:21 UTC] Session ID c69c006da24cd300be7fc54cfcd35f40 has potentially been hijacked as it failed the fingerprint check. The session has automatically been destroyed.

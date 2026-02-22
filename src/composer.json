@@ -57,7 +57,6 @@
         "monolog/monolog": "^3.9",
         "nelexa/zip": "^4.0.2",
         "php-amqplib/php-amqplib": "^3.7",
-        "php-debugbar/php-debugbar": "^3.0.0",
         "php-debugbar/twig-bridge": "^2.0.0",
         "phpmyadmin/motranslator": "^6.0.0",
         "pimple/pimple": "^3.6",
@@ -87,6 +86,7 @@
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.92.3",
+        "php-debugbar/php-debugbar": "^3.4",
         "phpstan/extension-installer": "^1.4.3",
         "phpstan/phpstan": "^2.1.33",
         "phpstan/phpstan-deprecation-rules": "^2.0.3",

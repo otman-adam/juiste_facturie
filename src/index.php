@@ -14,15 +14,17 @@ global $di;
 
 // Setting up the debug bar
 $debugBar = new DebugBar\StandardDebugBar();
-$debugBar['request']->useHtmlVarDumper();
-$debugBar['messages']->useHtmlVarDumper();
+// Note: useHtmlVarDumper() method was removed in php-debugbar 3.4+
+// $debugBar['request']->useHtmlVarDumper();
+// $debugBar['messages']->useHtmlVarDumper();
 
 $config = FOSSBilling\Config::getConfig();
 $config['info']['salt'] = '********';
 $config['db'] = array_fill_keys(array_keys($config['db']), '********');
 
 $configCollector = new DebugBar\DataCollector\ConfigCollector($config);
-$configCollector->useHtmlVarDumper();
+// Note: useHtmlVarDumper() method was removed in php-debugbar 3.4+
+// $configCollector->useHtmlVarDumper();
 
 $debugBar->addCollector($configCollector);
 

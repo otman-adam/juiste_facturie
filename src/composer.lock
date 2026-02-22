@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f3bc0b5bc94b8b786bb083a817766c0c",
+    "content-hash": "09215025b7f90591694fb49331ca970f",
     "packages": [
         {
             "name": "antcms/antloader",
