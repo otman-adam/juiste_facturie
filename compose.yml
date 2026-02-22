@@ -13,6 +13,7 @@ services:
     # PHP Application
     app:
         build: ./docker/php
+        env_file: .env
         volumes:
             - ./src:/var/www/html
         environment:

@@ -1,4 +1,3 @@
-# Use the PHP 8.3 FPM image
 FROM php:8.3-fpm
 
 # 1. Install system dependencies
@@ -8,15 +7,19 @@ RUN apt-get update && apt-get install -y \
     libjpeg-dev \
     libfreetype6-dev \
     libzip-dev \
+    libmagickwand-dev \
+    libbz2-dev \
     unzip \
     git \
     && rm -rf /var/lib/apt/lists/*
 
-# 2. Install PHP extensions required by FOSSBilling AND RabbitMQ
+# 2. Install PHP extensions
 RUN docker-php-ext-configure gd --with-freetype --with-jpeg \
-    && docker-php-ext-install intl gd pdo_mysql zip opcache sockets
+    && docker-php-ext-install intl gd pdo_mysql zip opcache sockets bz2 \
+    && pecl install imagick \
+    && docker-php-ext-enable imagick
 
-# 3. Install Composer globally
+# 3. Install Composer
 COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
 
 WORKDIR /var/www/html
