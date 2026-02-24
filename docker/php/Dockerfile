@@ -24,7 +24,7 @@ RUN docker-php-ext-configure gd --with-freetype --with-jpeg \
 COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
 
 # 4. Create cron job file for FOSSBilling
-RUN echo '*/5 * * * * php /var/www/html/cron.php >> /var/www/html/data/log/cron.log 2>&1' > /etc/cron.d/fossbilling-cron && \
+RUN echo '*/5 * * * * root php /var/www/html/cron.php >> /var/www/html/data/log/cron.log 2>&1' > /etc/cron.d/fossbilling-cron && \
     chmod 0644 /etc/cron.d/fossbilling-cron
 
 # 5. Copy and set up entrypoint script
