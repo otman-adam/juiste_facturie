@@ -101,8 +101,7 @@
             "phpstan/extension-installer": true,
             "php-http/discovery": true,
             "liborm85/composer-vendor-cleaner": true
-        },
-        "vendor-dir": "src/vendor"
+        }
     },
     "replace": {
         "php-http/message-factory": "*",
