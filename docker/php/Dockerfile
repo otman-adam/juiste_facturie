@@ -27,6 +27,13 @@ COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
 RUN printf 'SHELL=/bin/sh\nPATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\n*/5 * * * * root /usr/local/bin/php /var/www/html/cron.php >> /var/www/html/data/log/cron.log 2>&1\n' > /etc/cron.d/fossbilling-cron && \
     chmod 0644 /etc/cron.d/fossbilling-cron
 
+# 5. Copy startup script
+COPY docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
+RUN tr -d '\r' < /usr/local/bin/docker-entrypoint.sh > /usr/local/bin/docker-entrypoint.sh.lf \
+    && mv /usr/local/bin/docker-entrypoint.sh.lf /usr/local/bin/docker-entrypoint.sh \
+    && sed -i '1s/^\xEF\xBB\xBF//' /usr/local/bin/docker-entrypoint.sh \
+    && chmod +x /usr/local/bin/docker-entrypoint.sh
+
 WORKDIR /var/www/html
 
-CMD service cron start && php-fpm
+ENTRYPOINT ["/usr/local/bin/docker-entrypoint.sh"]
