@@ -11,7 +11,7 @@ Local Docker setup for FOSSBilling `0.7.2`.
 
 ## Prerequisites
 
-- Docker Desktop or Docker Engine running on your machine.
+- Docker Desktop (Win/Mac) or Docker Engine (Linux) running on your machine.
 
 ## 1) Clone and configure
 
