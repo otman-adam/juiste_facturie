@@ -11,7 +11,7 @@ Local Docker setup for FOSSBilling `0.7.2`.
 
 ## Prerequisites
 
-- Docker Desktop (Win/Mac) or Docker Engine (Linux) running on your machine.
+Docker Desktop (Win/Mac) or Docker Engine (Linux) running on your machine.
 
 ## 1) Clone and configure
 
@@ -20,22 +20,20 @@ git clone https://github.com/LucasLeonte/FOSSBilling.git
 cd FOSSBilling
 ```
 
-Create `.env` and copy credentials from Teams.
-
-```bash
-cd src
-```
-
-Create `config.php` and copy file from Teams.
+- Create `.env` in project root and copy credentials from Teams.
+- Create `config.php` in `src` folder and copy file from Teams.
 
 ## 2) Build and start services
+
+From project root, run:
 
 ```bash
 docker compose up -d --build
 docker compose ps
 ```
 
-Open `http://localhost:8080`.
+- You should see 4 services running: web, app, db, rabbitmq.
+- Open `http://localhost:8080`.
 
 ## 3) Initialize database (first run only)
 

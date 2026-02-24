@@ -27,10 +27,6 @@ COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
 RUN printf 'SHELL=/bin/sh\nPATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\n*/5 * * * * root /usr/local/bin/php /var/www/html/cron.php >> /var/www/html/data/log/cron.log 2>&1\n' > /etc/cron.d/fossbilling-cron && \
     chmod 0644 /etc/cron.d/fossbilling-cron
 
-# 5. Copy and set up entrypoint script
-COPY docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
-RUN chmod +x /usr/local/bin/docker-entrypoint.sh
-
 WORKDIR /var/www/html
 
-ENTRYPOINT ["/usr/local/bin/docker-entrypoint.sh"]
+CMD service cron start && php-fpm
