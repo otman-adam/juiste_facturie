@@ -22,15 +22,15 @@ services:
 
     # Database (MariaDB 10.11+)
     db:
-        image: mariadb:10.11
+        build:
+            context: .
+            dockerfile: docker/db/Dockerfile
         environment:
             MARIADB_DATABASE: fossbilling
             MARIADB_ROOT_PASSWORD: root_password
             MARIADB_USER: billing_user
             MARIADB_PASSWORD: billing_password
         volumes:
-            - ./docker/db/init:/docker-entrypoint-initdb.d:ro
-            - ./src/install/sql:/fossbilling-install-sql:ro
             - db_data:/var/lib/mysql
 
     # Message Broker (RabbitMQ)
