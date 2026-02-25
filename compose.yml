@@ -29,6 +29,8 @@ services:
             MARIADB_USER: billing_user
             MARIADB_PASSWORD: billing_password
         volumes:
+            - ./docker/db/init:/docker-entrypoint-initdb.d:ro
+            - ./src/install/sql:/fossbilling-install-sql:ro
             - db_data:/var/lib/mysql
 
     # Message Broker (RabbitMQ)
