@@ -20,7 +20,7 @@ Docker Desktop (Win/Mac) or Docker Engine (Linux) running on your machine.
 ## 1) Clone and configure
 
 ```bash
-git clone https://github.com/LucasLeonte/FOSSBilling.git
+git clone https://github.com/Integration-Project-2026-Groep-2/Facturatie.git
 cd FOSSBilling
 ```
 
